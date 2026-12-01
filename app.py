@@ -11,6 +11,7 @@ def hello():
     return (
         "<html><body>"
         "<h1>Bonjour, monde!</h1>"
+        "<p>Preview update test #1</p>"
         f"<p>Branch: <code>{branch}</code></p>"
         f"<p>Host: <code>{host}</code></p>"
         "</body></html>"
