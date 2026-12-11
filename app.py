@@ -1,4 +1,5 @@
 import os
+from datetime import date
 from flask import Flask, jsonify
 
 app = Flask(__name__)
@@ -19,7 +20,7 @@ def hello():
 
 @app.route("/health")
 def health():
-    return jsonify({"status": "ok"}), 200
+    return jsonify({"status": "ok", "date": date.today().isoformat()}), 200
 
 
 if __name__ == "__main__":
