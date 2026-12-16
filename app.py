@@ -18,7 +18,7 @@ def hello():
 
 
 @app.route("/version")
-def version():
+def api_version():
     return jsonify({"version": "1.0"})
 
 
