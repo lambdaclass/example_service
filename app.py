@@ -22,6 +22,11 @@ def version():
     return jsonify({"version": "1.0"})
 
 
+@app.route("/ready")
+def ready():
+    return {"ready": True}
+
+
 @app.route("/health")
 def health():
     return {"status": "ok"}
