@@ -1,7 +1,15 @@
 import os
+
 from flask import Flask
 
+from bookings import bp as bookings_bp, register_error_handlers
+from db import init_db
+
 app = Flask(__name__)
+app.register_blueprint(bookings_bp)
+register_error_handlers(app)
+
+init_db()
 
 
 @app.route("/")
