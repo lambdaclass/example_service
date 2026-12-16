@@ -17,6 +17,11 @@ def hello():
     )
 
 
+@app.route("/ready")
+def ready():
+    return {"ready": True}
+
+
 @app.route("/health")
 def health():
     return {"status": "ok"}
